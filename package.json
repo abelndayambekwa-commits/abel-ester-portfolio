@@ -1,0 +1,9 @@
+{
+  "name": "abel-ester-portfolio",
+  "private": true,
+  "type": "module",
+  "description": "Abel Ester portfolio website with chat assistant",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0"
+  }
+}

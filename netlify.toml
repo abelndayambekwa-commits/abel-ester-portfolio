@@ -1,0 +1,7 @@
+# Netlify settings for Abel Ester's portfolio
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
